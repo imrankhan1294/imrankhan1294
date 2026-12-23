@@ -7,6 +7,15 @@ Engineering focus: building systems that turn complex data into dependable decis
 
 ## Featured engineering projects
 
+### [Local Model Foundry](https://github.com/imrankhan1294/local-model-foundry)
+**Language model pretraining from scratch · free community tutorial**
+
+A beginner-friendly, reproducible PyTorch lab with tokenizer training, causal attention, validation, checkpoint/resume and a larger GPU-ready architecture. No hosted API or pretrained weights needed.
+
+- A complete CPU smoke run reduced held-out synthetic text loss from **6.1051 to 3.5789** over 80 optimizer steps, including a restart.
+- Four automated tests passed, including exact CPU resume equivalence and causal masking. [Reproduction and limitations](https://github.com/imrankhan1294/local-model-foundry/blob/main/TEST_RESULTS.md)
+- The larger 111M-parameter configuration is a scaling template, not a frontier-model benchmark; GPU performance remains unmeasured.
+
 ### [PlanExpiry Lab](https://github.com/imrankhan1294/planexpiry-lab)
 **Agent reliability, evidence-aware decision-making and applied ML**
 
