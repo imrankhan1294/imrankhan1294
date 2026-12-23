@@ -1,16 +1,41 @@
-## Hi there 👋
+# Imran Khan Mohammed
 
-<!--
-**imrankhan1294/imrankhan1294** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Data & AI Engineering · Applied ML · Reliable Data Systems**  
+Chicago, Illinois · [LinkedIn](https://www.linkedin.com/in/imrankhan1294/)
 
-Here are some ideas to get you started:
+Engineering focus: building systems that turn complex data into dependable decisions. This portfolio brings together autonomous workflow evaluation, machine learning under distribution shift, retrieval quality, cloud data modernization and database correctness.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured engineering projects
+
+### [PlanExpiry Lab](https://github.com/imrankhan1294/planexpiry-lab)
+**Agent reliability, evidence-aware decision-making and applied ML**
+
+An offline research lab for agents that must decide when to recheck evidence, when to abstain, and how to avoid repeating an action after an interrupted execution.
+
+- **256 synthetic retrieval cases:** version-matched search agreed with exhaustive top-k ranking in every case; mixed-generation bounds missed the winner in all 128 deliberately targeted updates. [Experiment](https://github.com/imrankhan1294/planexpiry-lab/blob/main/retrieval-prefix-bound/SNAPSHOT.md)
+- **Crash-recovery experiments:** compare retry policies, durable identities and atomic receipts using isolated SQLite processes. [Methods and code](https://github.com/imrankhan1294/planexpiry-lab/blob/main/durable-intent.py)
+- **Forecasting and calibration:** use public electricity-demand data and synthetic shifted scenarios to test whether uncertainty intervals stay reliable when feedback arrives late. [Forecast study](https://github.com/imrankhan1294/planexpiry-lab/tree/main/research/forecast-feedback)
+
+### [Migration Parity Lab](https://github.com/imrankhan1294/migration-parity-lab)
+**Data engineering, database validation and ML-based drift triage**
+
+A read-only Python cutover investigation agent that reconciles records by business key, reports evidence and abstains when information is incomplete. Its separate synthetic benchmark compares deterministic checks with learned inspection policies.
+
+- On 180 fixed synthetic test cases, row-count-only validation missed 108 of 126 defects. [Evaluation](https://github.com/imrankhan1294/migration-parity-lab/blob/main/EVALUATION.md)
+- Twenty independent retraining experiments test whether robust routing withstands distribution shift; the noise-shift tradeoff exposed lower false positives **and** lower recall. [Repeated experiment](https://github.com/imrankhan1294/migration-parity-lab/blob/main/repeated_robust_routing.py)
+- The [PostgreSQL parity demonstration](https://github.com/imrankhan1294/migration-parity-lab/blob/main/PAGILA_PARITY.md) shows why matching global totals is insufficient to establish correctness.
+
+## Technical focus
+
+| Area | Technologies and methods |
+| --- | --- |
+| AI & ML | Agent evaluation, uncertainty calibration, forecasting, retrieval, model evaluation |
+| Data | Python, SQL, PostgreSQL, SQL Server, Db2, data integration, reconciliation |
+| Cloud | AWS, Azure, cloud-native data platforms, migration and modernization |
+| Engineering | Reproducible experiments, automated tests, benchmarks, evidence traces |
+
+## Engineering notes
+
+Results are linked to runnable methods and their assumptions. Synthetic fixtures are clearly identified; no production reliability claims are made from simulated data. The strongest lesson from these experiments is often a failure case rather than a headline metric.
+
+**Interested in applied AI, ML engineering, data platforms or open-source collaboration?** [Connect on LinkedIn](https://www.linkedin.com/in/imrankhan1294/).
