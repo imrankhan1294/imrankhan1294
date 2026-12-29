@@ -1,0 +1,7 @@
+{
+  "cases": 1296,
+  "restricted_visible": 369,
+  "restricted_hidden": 927,
+  "policy_first_top1_mismatches": 0,
+  "rank_first_filter_top1_misses": 927
+}

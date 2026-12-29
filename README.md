@@ -7,6 +7,14 @@ Engineering focus: building systems that turn complex data into dependable decis
 
 ## Featured engineering projects
 
+### [Agent Boundary Lab](https://github.com/imrankhan1294/imrankhan1294/tree/main/projects/agent-boundary-lab)
+**AI agent security · permission-aware retrieval · transactional approval · concurrency**
+
+Can a retrieval agent still release a document after its reviewer approves it and the requester's access changes? This offline Python and SQLite lab rechecks authorization at release, filters documents before scoring and enforces a durable per-run search budget.
+
+- Permission-aware top-1 matched an independent oracle in **1,296 synthetic ACL cases**. Filtering a one-slot shortlist after ranking lost the eligible fallback in **927**.
+- In a **16-worker** test, concurrent retries produced one queue entry. A separate shared-budget race admitted exactly five searches against a five-call limit. [Code, tests and reproduction](https://github.com/imrankhan1294/imrankhan1294/tree/main/projects/agent-boundary-lab)
+
 ### [Local Model Foundry](https://github.com/imrankhan1294/local-model-foundry)
 **Language model pretraining from scratch · free community tutorial**
 

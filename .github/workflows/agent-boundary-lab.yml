@@ -1,0 +1,26 @@
+name: Agent Boundary Lab
+on:
+  push:
+    paths:
+      - 'projects/agent-boundary-lab/**'
+      - '.github/workflows/agent-boundary-lab.yml'
+  pull_request:
+    paths:
+      - 'projects/agent-boundary-lab/**'
+      - '.github/workflows/agent-boundary-lab.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    defaults:
+      run:
+        working-directory: projects/agent-boundary-lab
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - run: python3 -m unittest -v
+      - run: python3 demo.py
+      - run: |
+          python3 evaluate.py > "$RUNNER_TEMP/evaluation.json"
+          diff -u results.json "$RUNNER_TEMP/evaluation.json"
