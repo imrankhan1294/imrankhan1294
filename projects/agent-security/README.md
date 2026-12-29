@@ -22,7 +22,7 @@ python -m pip install ./policykit ./scope-index ./toolgate
 npm install --global ./wasm-task-runner
 ```
 
-The packages install from source. The build workflow also produces wheels and an npm tarball. Use the **agent-security-distributions** artifact on a successful [workflow run](https://github.com/imrankhan1294/imrankhan1294/actions/workflows/agent-security-tools.yml).
+The packages install from source. The build workflow also produces wheels, an npm tarball, and a clean-install verification bundle. Download **agent-security-distributions** from a successful [workflow run](https://github.com/imrankhan1294/imrankhan1294/actions/workflows/agent-security-tools.yml) (requires GitHub sign-in and expires) and follow the [installed-package quickstart](distribution/QUICKSTART.md).
 
 ## Connect an MCP host
 
@@ -49,6 +49,8 @@ In your MCP client, register the absolute path to the virtual environment's `too
 }
 ```
 
+The gateway starts its upstream in the policy file’s parent directory. If you copy the policy elsewhere, create `index.db` next to that copy or set the upstream database argument to an absolute path.
+
 The host sets the run ID, source and upstream principal. Keep the local state directory and configuration outside the agent's file and shell capabilities. Replace the checked-in tenant snapshot with your own documents, memberships and ACLs. A new host-issued run starts a new budget.
 
 ## Verify the checkout
@@ -60,7 +62,7 @@ policykit eval
 policykit lint examples/gateway.json --sarif
 ```
 
-The Python tests use real HTTP sockets, the MCP Python client, separate upstream and downstream processes, on-disk SQLite and parallel connections. The Node tests compile and execute Wasm binaries. CI builds the distributable artifacts after the checks pass.
+The Python tests use real HTTP sockets, the MCP Python client, separate upstream and downstream processes, on-disk SQLite and parallel connections. The Node tests compile and execute Wasm binaries. CI checks the wheel installation from a separate environment outside the checkout, verifies a fictional analyst can retrieve only the permitted document, and confirms a subsequent snapshot revokes that access without changing reviewer access. [Installed-entry-point smoke test](distribution/verify_install.py) · [Verified local results](distribution/VERIFICATION.md).
 
 ## Coverage and evidence
 

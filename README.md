@@ -18,7 +18,7 @@ Four installable projects for teams running agents and language models. Each has
 | [PolicyKit](https://github.com/imrankhan1294/imrankhan1294/tree/main/projects/agent-security/policykit) | Filter chat requests and responses, gate tool catalogs in CI, inspect vendored artifacts and identify unapproved model usage in telemetry. |
 | [Wasm Task Runner](https://github.com/imrankhan1294/imrankhan1294/tree/main/projects/agent-security/wasm-task-runner) | Run a compiled numeric function with zero host imports, bounded CPU and memory, and a hard wall deadline. |
 
-[Install the tools](https://github.com/imrankhan1294/imrankhan1294/tree/main/projects/agent-security#install-from-a-checkout) · [Builds and test runs](https://github.com/imrankhan1294/imrankhan1294/actions/workflows/agent-security-tools.yml)
+[Install the tools](https://github.com/imrankhan1294/imrankhan1294/tree/main/projects/agent-security#install-from-a-checkout) · [Clean-install quickstart](https://github.com/imrankhan1294/imrankhan1294/blob/main/projects/agent-security/distribution/QUICKSTART.md) · [Builds and test runs](https://github.com/imrankhan1294/imrankhan1294/actions/workflows/agent-security-tools.yml)
 
 ### [Agent Boundary Lab](https://github.com/imrankhan1294/imrankhan1294/tree/main/projects/agent-boundary-lab)
 **AI agent security · permission-aware retrieval · transactional approval · concurrency**

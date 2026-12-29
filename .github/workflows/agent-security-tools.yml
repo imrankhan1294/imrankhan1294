@@ -25,7 +25,7 @@ jobs:
       - name: Build wheels
         run: python -m pip wheel --no-deps --wheel-dir dist ./policykit ./scope-index ./toolgate
       - name: Install distributions
-        run: python -m pip install dist/*.whl
+        run: python -m pip install -c distribution/constraints.txt dist/*.whl
       - name: Exercise local HTTP, MCP, policy and storage interfaces
         run: python -m unittest discover -s tests -v
       - name: Check example tool permissions and regression corpus
@@ -40,8 +40,23 @@ jobs:
           npm install --prefix "$RUNNER_TEMP/runner" ./dist/*.tgz
           python -c "from pathlib import Path; Path('/tmp/add.wasm').write_bytes(bytes.fromhex('0061736d0100000001070160027f7f017f030201000707010361646400000a09010700200020016a0b'))"
           test "$("$RUNNER_TEMP/runner/node_modules/.bin/wasm-task-runner" /tmp/add.wasm add 17 25)" = '{"value":42}'
+      - name: Prepare portable smoke-test bundle
+        run: |
+          mkdir -p dist/examples
+          cp examples/gateway.json examples/tenant.json dist/examples/
+          cp distribution/QUICKSTART.md distribution/VERIFICATION.md distribution/verify_install.py distribution/constraints.txt dist/
+      - name: Verify a clean installed environment outside the checkout
+        run: |
+          cp -a dist "$RUNNER_TEMP/agent-security-bundle"
+          python -m venv "$RUNNER_TEMP/agent-security-smoke"
+          . "$RUNNER_TEMP/agent-security-smoke/bin/activate"
+          cd "$RUNNER_TEMP/agent-security-bundle"
+          python -m pip install -c constraints.txt ./*.whl
+          python -m pip check
+          python verify_install.py > verification.json
+          cp verification.json "$GITHUB_WORKSPACE/projects/agent-security/dist/verification.json"
       - name: Record distribution digests
-        run: cd dist && sha256sum *.whl *.tgz > SHA256SUMS
+        run: cd dist && sha256sum *.whl *.tgz QUICKSTART.md VERIFICATION.md verify_install.py constraints.txt examples/*.json verification.json > SHA256SUMS
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
           name: agent-security-distributions
