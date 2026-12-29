@@ -1,11 +1,24 @@
 # Imran Khan Mohammed
 
-**Data & AI Engineering · Applied ML · Reliable Data Systems**  
+**AI security tooling · Applied ML · Data infrastructure**  
 Chicago, Illinois · [LinkedIn](https://www.linkedin.com/in/imrankhan1294/)
 
-Engineering focus: building systems that turn complex data into dependable decisions. This portfolio brings together autonomous workflow evaluation, machine learning under distribution shift, retrieval quality, cloud data modernization and database correctness.
+I build tools for controlling what agents can read, which actions they can take, and how operators can verify what happened. My other work covers machine learning under distribution shift, local model training and migration correctness.
 
 ## Featured engineering projects
+
+### [Agent Security Tools](https://github.com/imrankhan1294/imrankhan1294/tree/main/projects/agent-security)
+
+Four installable projects for teams running agents and language models. Each has a command-line entry point, an operator guide and executable tests.
+
+| Project | What you can use |
+| --- | --- |
+| [Toolgate](https://github.com/imrankhan1294/imrankhan1294/tree/main/projects/agent-security/toolgate) | Put an existing MCP server behind an allowlist. Review an exact call, spend a durable run budget and verify the audit trail against an external checkpoint. |
+| [Scope Index](https://github.com/imrankhan1294/imrankhan1294/tree/main/projects/agent-security/scope-index) | Serve searchable documents to an MCP client with tenant-bound identities, document-level permissions and atomic ACL refreshes. |
+| [PolicyKit](https://github.com/imrankhan1294/imrankhan1294/tree/main/projects/agent-security/policykit) | Filter chat requests and responses, gate tool catalogs in CI, inspect vendored artifacts and identify unapproved model usage in telemetry. |
+| [Wasm Task Runner](https://github.com/imrankhan1294/imrankhan1294/tree/main/projects/agent-security/wasm-task-runner) | Run a compiled numeric function with zero host imports, bounded CPU and memory, and a hard wall deadline. |
+
+[Install the tools](https://github.com/imrankhan1294/imrankhan1294/tree/main/projects/agent-security#install-from-a-checkout) · [Builds and test runs](https://github.com/imrankhan1294/imrankhan1294/actions/workflows/agent-security-tools.yml)
 
 ### [Agent Boundary Lab](https://github.com/imrankhan1294/imrankhan1294/tree/main/projects/agent-boundary-lab)
 **AI agent security · permission-aware retrieval · transactional approval · concurrency**

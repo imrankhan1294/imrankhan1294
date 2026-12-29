@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-toolgate"
+version = "0.1.0"
+description = "Operator-controlled MCP stdio gateway with approvals and verifiable audit history"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["mcp>=1.29,<2", "agent-policykit==0.1.0", "jsonschema>=4.23,<5"]
+
+[project.scripts]
+toolgate = "toolgate.cli:main"
+
+[tool.setuptools]
+packages = ["toolgate"]

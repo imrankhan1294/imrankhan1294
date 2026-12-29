@@ -1,0 +1,10 @@
+{
+  "name": "wasm-task-runner",
+  "version": "0.1.0",
+  "description": "Linux batch runner for import-free numeric WebAssembly functions",
+  "type": "module",
+  "engines": {"node": ">=22"},
+  "bin": {"wasm-task-runner": "./cli.mjs"},
+  "files": ["cli.mjs", "worker.mjs", "README.md"],
+  "scripts": {"test": "node --test runner.test.mjs"}
+}

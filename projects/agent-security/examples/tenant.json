@@ -1,0 +1,8 @@
+{
+  "tenant": "workshop", "revision": 1,
+  "members": {"analyst": ["ops"], "reviewer": ["ops", "finance"]},
+  "documents": [
+    {"id":"handoff","body":"Cutover handoff: reconcile the queue before switching readers.","acl":{"ops":"allow"}},
+    {"id":"finance","body":"Cutover forecast: review the monthly estimate.","acl":{"finance":"allow"}}
+  ]
+}

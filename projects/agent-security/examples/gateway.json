@@ -1,0 +1,9 @@
+{
+  "upstream": {"command":"scope-index","args":["--db","index.db","serve","--tenant","workshop","--actor","analyst"]},
+  "calls": 100, "repeats": 10, "approval_ttl": 300, "timeout": 15,
+  "tools": [
+    {"name":"search_documents","description":"Search the operator-selected document collection.","mode":"read",
+     "inputSchema":{"type":"object","properties":{"query":{"type":"string","minLength":1,"maxLength":512},
+       "limit":{"type":"integer","minimum":1,"maximum":20}},"required":["query"],"additionalProperties":false}}
+  ]
+}
