@@ -27,7 +27,7 @@ result = await client.call_tool(
 )
 ```
 
-Toolgate binds the ticket to the policy content and location, run, source, tool name and canonical argument values. In a single SQLite write transaction, it claims the ticket and appends the dispatch event. Concurrent claims cannot dispatch twice. A crash or timeout after the claim can leave the upstream effect unknown. Investigate the upstream receipt before issuing another approval. For a batch host, the installed `toolgate call` client accepts JSON arguments on stdin and attaches this metadata with `--ticket TICKET`. Read and review calls use the same MCP boundary.
+Each gateway process reads its policy at startup. Restart active sessions to apply a policy edit. Toolgate binds the ticket to the policy content and location, run, source, tool name and canonical argument values. In a single SQLite write transaction, it claims the ticket and appends the dispatch event. Concurrent claims cannot dispatch twice. A crash or timeout after the claim can leave the upstream effect unknown. Investigate the upstream receipt before issuing another approval. For a batch host, the installed `toolgate call` client accepts JSON arguments on stdin and attaches this metadata with `--ticket TICKET`. Read and review calls use the same MCP boundary.
 
 ## Optional argument guards
 

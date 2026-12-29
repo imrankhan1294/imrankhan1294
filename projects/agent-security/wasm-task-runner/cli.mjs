@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+import { constants } from "node:fs";
 import { open } from "node:fs/promises";
 import { spawn } from "node:child_process";
 import { fileURLToPath } from "node:url";
@@ -7,7 +8,7 @@ const MAX_BYTES = 1024 * 1024;
 const MAX_OUTPUT = 8192;
 
 async function readModule(path) {
-  const file = await open(path, "r");
+  const file = await open(path, constants.O_RDONLY | constants.O_NONBLOCK);
   try {
     const stat = await file.stat();
     if (!stat.isFile() || stat.size < 8 || stat.size > MAX_BYTES) throw Error("invalid module size or type");

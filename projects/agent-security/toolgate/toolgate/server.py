@@ -35,12 +35,6 @@ def load_policy(path):
         if tool["mode"] not in ("read", "review") or not isinstance(tool["description"], str):
             raise ValueError("invalid tool contract")
         schema = tool["inputSchema"]
-        # Only these schema features are supported. No reference resolution or unbounded regex work.
-        if set(schema) - {"type", "properties", "additionalProperties", "required"}:
-            raise ValueError("unsupported top-level schema keyword")
-        for spec in schema["properties"].values():
-            if set(spec) - {"type", "enum", "maxLength", "minLength", "minimum", "maximum"}:
-                raise ValueError("unsupported property keyword")
         for field, guard in tool.get("guards", {}).items():
             if schema["properties"].get(field, {}).get("type") != "string" or field not in schema.get("required", []):
                 raise ValueError("guard requires a mandatory string argument")

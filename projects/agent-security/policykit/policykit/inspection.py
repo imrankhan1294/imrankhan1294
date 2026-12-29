@@ -30,9 +30,17 @@ def issues(manifest):
         seen.add(name)
         if schema.get("type") != "object" or schema.get("additionalProperties") is not False:
             codes.append("open_argument_surface")
-        if "patternProperties" in schema or "$ref" in schema:
+        if set(schema) - {"type", "properties", "additionalProperties", "required"}:
             codes.append("unbounded_schema")
-        for prop, spec in schema.get("properties", {}).items():
+        props = schema.get("properties", {})
+        required = schema.get("required", [])
+        if not isinstance(props, dict) or not isinstance(required, list):
+            raise ValueError("invalid argument schema")
+        if any(not isinstance(field, str) or field not in props for field in required):
+            codes.append("undeclared_required_argument")
+        for prop, spec in props.items():
+            if isinstance(spec, dict) and set(spec) - {"type", "enum", "maxLength", "minLength", "minimum", "maximum"}:
+                codes.append("unsupported_keyword:" + prop)
             if not isinstance(spec, dict) or spec.get("type") not in ("string", "integer", "boolean", "number"):
                 codes.append("unsupported_shape:" + prop)
             elif spec["type"] == "string" and not spec.get("enum") and not (

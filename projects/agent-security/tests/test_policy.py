@@ -68,3 +68,8 @@ class Policies(unittest.TestCase):
         self.assertEqual(result["missing_labels"], 1)
         self.assertEqual(result["unexpected_labels"], 1)
         self.assertEqual(result["first_mismatch_rows"], [1, 2])
+
+    def test_ci_flags_unsupported_schema_keywords(self):
+        tool = {"name": "lookup", "inputSchema": {"type": "object", "additionalProperties": False,
+                "properties": {"q": {"type": "string", "maxLength": 20, "anyOf": []}}}}
+        self.assertEqual(issues({"tools":[tool]})[0]["rule"], "unsupported_keyword:q")

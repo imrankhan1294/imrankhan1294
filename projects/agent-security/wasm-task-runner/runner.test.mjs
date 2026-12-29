@@ -39,3 +39,18 @@ for (const [which, name, args, expected] of [
     } finally { await rm(dir,{recursive:true,force:true}); }
   });
 }
+
+test("reject a named pipe before reading", async () => {
+  const dir = await mkdtemp(join(tmpdir(), "wasm-pipe-"));
+  try {
+    const fifo = join(dir, "input.wasm");
+    assert.equal(spawnSync("mkfifo", [fifo]).status, 0);
+    const cli = fileURLToPath(new URL("./cli.mjs", import.meta.url));
+    const run = spawnSync(process.execPath, [cli, fifo, "add"], {encoding: "utf8", timeout: 3000});
+    assert.ifError(run.error);
+    assert.equal(run.status, 1);
+    assert.match(run.stderr, /invalid module size or type/);
+  } finally {
+    await rm(dir, {recursive: true, force: true});
+  }
+});
