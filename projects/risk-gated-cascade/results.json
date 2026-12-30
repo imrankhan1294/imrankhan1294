@@ -1,0 +1,2630 @@
+{
+  "config": {
+    "grid": [
+      0.5,
+      0.65,
+      0.8,
+      0.9,
+      0.95,
+      0.98
+    ],
+    "risk": 0.05,
+    "alpha": 0.05,
+    "runs": 20
+  },
+  "aggregate": {
+    "clean": {
+      "always_fallback": {
+        "total": 8940,
+        "edge": 0,
+        "edge_errors": 0,
+        "total_errors": 106,
+        "edge_risk": null,
+        "fallback_share": 1.0,
+        "accuracy": 0.9881431767337807,
+        "splits_above_target": 0
+      },
+      "fixed_90": {
+        "total": 8940,
+        "edge": 3320,
+        "edge_errors": 14,
+        "total_errors": 114,
+        "edge_risk": 0.004216867469879518,
+        "fallback_share": 0.6286353467561522,
+        "accuracy": 0.987248322147651,
+        "splits_above_target": 0
+      },
+      "empirical": {
+        "total": 8940,
+        "edge": 6081,
+        "edge_errors": 212,
+        "total_errors": 285,
+        "edge_risk": 0.034862687058049666,
+        "fallback_share": 0.3197986577181208,
+        "accuracy": 0.9681208053691275,
+        "splits_above_target": 5
+      },
+      "risk_gate": {
+        "total": 8940,
+        "edge": 4788,
+        "edge_errors": 54,
+        "total_errors": 147,
+        "edge_risk": 0.011278195488721804,
+        "fallback_share": 0.46442953020134226,
+        "accuracy": 0.9835570469798658,
+        "splits_above_target": 0
+      },
+      "edge_only": {
+        "total": 8940,
+        "edge": 8940,
+        "edge_errors": 1183,
+        "total_errors": 1183,
+        "edge_risk": 0.13232662192393735,
+        "fallback_share": 0.0,
+        "accuracy": 0.8676733780760626,
+        "splits_above_target": 20
+      }
+    },
+    "dim_noise": {
+      "always_fallback": {
+        "total": 8940,
+        "edge": 0,
+        "edge_errors": 0,
+        "total_errors": 1204,
+        "edge_risk": null,
+        "fallback_share": 1.0,
+        "accuracy": 0.8653243847874721,
+        "splits_above_target": 0
+      },
+      "fixed_90": {
+        "total": 8940,
+        "edge": 693,
+        "edge_errors": 4,
+        "total_errors": 1205,
+        "edge_risk": 0.005772005772005772,
+        "fallback_share": 0.9224832214765101,
+        "accuracy": 0.8652125279642058,
+        "splits_above_target": 0
+      },
+      "empirical": {
+        "total": 8940,
+        "edge": 2960,
+        "edge_errors": 318,
+        "total_errors": 1371,
+        "edge_risk": 0.10743243243243243,
+        "fallback_share": 0.668903803131991,
+        "accuracy": 0.8466442953020135,
+        "splits_above_target": 16
+      },
+      "risk_gate": {
+        "total": 8940,
+        "edge": 1574,
+        "edge_errors": 74,
+        "total_errors": 1237,
+        "edge_risk": 0.04701397712833545,
+        "fallback_share": 0.8239373601789709,
+        "accuracy": 0.8616331096196868,
+        "splits_above_target": 5
+      },
+      "edge_only": {
+        "total": 8940,
+        "edge": 8940,
+        "edge_errors": 3361,
+        "total_errors": 3361,
+        "edge_risk": 0.37595078299776286,
+        "fallback_share": 0.0,
+        "accuracy": 0.6240492170022371,
+        "splits_above_target": 20
+      }
+    },
+    "pixel_shift": {
+      "always_fallback": {
+        "total": 8940,
+        "edge": 0,
+        "edge_errors": 0,
+        "total_errors": 4170,
+        "edge_risk": null,
+        "fallback_share": 1.0,
+        "accuracy": 0.5335570469798658,
+        "splits_above_target": 0
+      },
+      "fixed_90": {
+        "total": 8940,
+        "edge": 2207,
+        "edge_errors": 374,
+        "total_errors": 3674,
+        "edge_risk": 0.16946080652469417,
+        "fallback_share": 0.7531319910514541,
+        "accuracy": 0.5890380313199105,
+        "splits_above_target": 20
+      },
+      "empirical": {
+        "total": 8940,
+        "edge": 5281,
+        "edge_errors": 1471,
+        "total_errors": 3406,
+        "edge_risk": 0.27854572997538346,
+        "fallback_share": 0.4092841163310962,
+        "accuracy": 0.6190156599552572,
+        "splits_above_target": 20
+      },
+      "risk_gate": {
+        "total": 8940,
+        "edge": 3705,
+        "edge_errors": 804,
+        "total_errors": 3448,
+        "edge_risk": 0.21700404858299596,
+        "fallback_share": 0.5855704697986577,
+        "accuracy": 0.6143176733780761,
+        "splits_above_target": 20
+      },
+      "edge_only": {
+        "total": 8940,
+        "edge": 8940,
+        "edge_errors": 3596,
+        "total_errors": 3596,
+        "edge_risk": 0.4022371364653244,
+        "fallback_share": 0.0,
+        "accuracy": 0.5977628635346757,
+        "splits_above_target": 20
+      }
+    }
+  },
+  "first_split": {
+    "seed": 1230,
+    "calibration": {
+      "threshold": 0.8,
+      "n": 251,
+      "errors": 3,
+      "upper": 0.04041575901238884
+    },
+    "naive": {
+      "threshold": 0.65,
+      "n": 320,
+      "errors": 13,
+      "upper": 0.07519729556796795
+    },
+    "calibration_grid": [
+      {
+        "threshold": 0.5,
+        "n": 381,
+        "errors": 26,
+        "upper": 0.10547422672431382
+      },
+      {
+        "threshold": 0.65,
+        "n": 320,
+        "errors": 13,
+        "upper": 0.07519729556796795
+      },
+      {
+        "threshold": 0.8,
+        "n": 251,
+        "errors": 3,
+        "upper": 0.04041575901238884
+      },
+      {
+        "threshold": 0.9,
+        "n": 173,
+        "errors": 1,
+        "upper": 0.03891982070271303
+      },
+      {
+        "threshold": 0.95,
+        "n": 95,
+        "errors": 1,
+        "upper": 0.06990254854747484
+      },
+      {
+        "threshold": 0.98,
+        "n": 28,
+        "errors": 0,
+        "upper": 0.15716312745566285
+      }
+    ],
+    "clean": {
+      "always_fallback": {
+        "n": 447,
+        "edge": 0,
+        "edge_errors": 0,
+        "total_errors": 4,
+        "edge_error_rate": null,
+        "accuracy": 0.9910514541387024,
+        "fallback_calls": 447
+      },
+      "fixed_90": {
+        "n": 447,
+        "edge": 165,
+        "edge_errors": 1,
+        "total_errors": 4,
+        "edge_error_rate": 0.006060606060606061,
+        "accuracy": 0.9910514541387024,
+        "fallback_calls": 282
+      },
+      "empirical": {
+        "n": 447,
+        "edge": 323,
+        "edge_errors": 19,
+        "total_errors": 20,
+        "edge_error_rate": 0.058823529411764705,
+        "accuracy": 0.9552572706935123,
+        "fallback_calls": 124
+      },
+      "risk_gate": {
+        "n": 447,
+        "edge": 254,
+        "edge_errors": 5,
+        "total_errors": 8,
+        "edge_error_rate": 0.01968503937007874,
+        "accuracy": 0.9821029082774049,
+        "fallback_calls": 193
+      },
+      "edge_only": {
+        "n": 447,
+        "edge": 447,
+        "edge_errors": 62,
+        "total_errors": 62,
+        "edge_error_rate": 0.13870246085011187,
+        "accuracy": 0.8612975391498882,
+        "fallback_calls": 0
+      }
+    },
+    "dim_noise": {
+      "always_fallback": {
+        "n": 447,
+        "edge": 0,
+        "edge_errors": 0,
+        "total_errors": 62,
+        "edge_error_rate": null,
+        "accuracy": 0.8612975391498882,
+        "fallback_calls": 447
+      },
+      "fixed_90": {
+        "n": 447,
+        "edge": 42,
+        "edge_errors": 0,
+        "total_errors": 62,
+        "edge_error_rate": 0.0,
+        "accuracy": 0.8612975391498882,
+        "fallback_calls": 405
+      },
+      "empirical": {
+        "n": 447,
+        "edge": 159,
+        "edge_errors": 19,
+        "total_errors": 70,
+        "edge_error_rate": 0.11949685534591195,
+        "accuracy": 0.843400447427293,
+        "fallback_calls": 288
+      },
+      "risk_gate": {
+        "n": 447,
+        "edge": 88,
+        "edge_errors": 2,
+        "total_errors": 62,
+        "edge_error_rate": 0.022727272727272728,
+        "accuracy": 0.8612975391498882,
+        "fallback_calls": 359
+      },
+      "edge_only": {
+        "n": 447,
+        "edge": 447,
+        "edge_errors": 181,
+        "total_errors": 181,
+        "edge_error_rate": 0.40492170022371365,
+        "accuracy": 0.5950782997762863,
+        "fallback_calls": 0
+      }
+    },
+    "pixel_shift": {
+      "always_fallback": {
+        "n": 447,
+        "edge": 0,
+        "edge_errors": 0,
+        "total_errors": 203,
+        "edge_error_rate": null,
+        "accuracy": 0.5458612975391499,
+        "fallback_calls": 447
+      },
+      "fixed_90": {
+        "n": 447,
+        "edge": 119,
+        "edge_errors": 28,
+        "total_errors": 186,
+        "edge_error_rate": 0.23529411764705882,
+        "accuracy": 0.5838926174496645,
+        "fallback_calls": 328
+      },
+      "empirical": {
+        "n": 447,
+        "edge": 293,
+        "edge_errors": 99,
+        "total_errors": 171,
+        "edge_error_rate": 0.3378839590443686,
+        "accuracy": 0.6174496644295302,
+        "fallback_calls": 154
+      },
+      "risk_gate": {
+        "n": 447,
+        "edge": 200,
+        "edge_errors": 53,
+        "total_errors": 171,
+        "edge_error_rate": 0.265,
+        "accuracy": 0.6174496644295302,
+        "fallback_calls": 247
+      },
+      "edge_only": {
+        "n": 447,
+        "edge": 447,
+        "edge_errors": 196,
+        "total_errors": 196,
+        "edge_error_rate": 0.43847874720357943,
+        "accuracy": 0.5615212527964206,
+        "fallback_calls": 0
+      }
+    }
+  },
+  "gated_splits": 20,
+  "split_summary": [
+    {
+      "seed": 1230,
+      "calibration": {
+        "threshold": 0.8,
+        "n": 251,
+        "errors": 3,
+        "upper": 0.04041575901238884
+      },
+      "naive": {
+        "threshold": 0.65,
+        "n": 320,
+        "errors": 13,
+        "upper": 0.07519729556796795
+      },
+      "outcomes": {
+        "clean": {
+          "always_fallback": {
+            "n": 447,
+            "edge": 0,
+            "edge_errors": 0,
+            "total_errors": 4
+          },
+          "fixed_90": {
+            "n": 447,
+            "edge": 165,
+            "edge_errors": 1,
+            "total_errors": 4
+          },
+          "empirical": {
+            "n": 447,
+            "edge": 323,
+            "edge_errors": 19,
+            "total_errors": 20
+          },
+          "risk_gate": {
+            "n": 447,
+            "edge": 254,
+            "edge_errors": 5,
+            "total_errors": 8
+          },
+          "edge_only": {
+            "n": 447,
+            "edge": 447,
+            "edge_errors": 62,
+            "total_errors": 62
+          }
+        },
+        "dim_noise": {
+          "always_fallback": {
+            "n": 447,
+            "edge": 0,
+            "edge_errors": 0,
+            "total_errors": 62
+          },
+          "fixed_90": {
+            "n": 447,
+            "edge": 42,
+            "edge_errors": 0,
+            "total_errors": 62
+          },
+          "empirical": {
+            "n": 447,
+            "edge": 159,
+            "edge_errors": 19,
+            "total_errors": 70
+          },
+          "risk_gate": {
+            "n": 447,
+            "edge": 88,
+            "edge_errors": 2,
+            "total_errors": 62
+          },
+          "edge_only": {
+            "n": 447,
+            "edge": 447,
+            "edge_errors": 181,
+            "total_errors": 181
+          }
+        },
+        "pixel_shift": {
+          "always_fallback": {
+            "n": 447,
+            "edge": 0,
+            "edge_errors": 0,
+            "total_errors": 203
+          },
+          "fixed_90": {
+            "n": 447,
+            "edge": 119,
+            "edge_errors": 28,
+            "total_errors": 186
+          },
+          "empirical": {
+            "n": 447,
+            "edge": 293,
+            "edge_errors": 99,
+            "total_errors": 171
+          },
+          "risk_gate": {
+            "n": 447,
+            "edge": 200,
+            "edge_errors": 53,
+            "total_errors": 171
+          },
+          "edge_only": {
+            "n": 447,
+            "edge": 447,
+            "edge_errors": 196,
+            "total_errors": 196
+          }
+        }
+      }
+    },
+    {
+      "seed": 1231,
+      "calibration": {
+        "threshold": 0.9,
+        "n": 154,
+        "errors": 1,
+        "upper": 0.043630841771190504
+      },
+      "naive": {
+        "threshold": 0.8,
+        "n": 230,
+        "errors": 5,
+        "upper": 0.05714599768085044
+      },
+      "outcomes": {
+        "clean": {
+          "always_fallback": {
+            "n": 447,
+            "edge": 0,
+            "edge_errors": 0,
+            "total_errors": 2
+          },
+          "fixed_90": {
+            "n": 447,
+            "edge": 170,
+            "edge_errors": 0,
+            "total_errors": 2
+          },
+          "empirical": {
+            "n": 447,
+            "edge": 252,
+            "edge_errors": 0,
+            "total_errors": 2
+          },
+          "risk_gate": {
+            "n": 447,
+            "edge": 170,
+            "edge_errors": 0,
+            "total_errors": 2
+          },
+          "edge_only": {
+            "n": 447,
+            "edge": 447,
+            "edge_errors": 45,
+            "total_errors": 45
+          }
+        },
+        "dim_noise": {
+          "always_fallback": {
+            "n": 447,
+            "edge": 0,
+            "edge_errors": 0,
+            "total_errors": 51
+          },
+          "fixed_90": {
+            "n": 447,
+            "edge": 36,
+            "edge_errors": 0,
+            "total_errors": 51
+          },
+          "empirical": {
+            "n": 447,
+            "edge": 83,
+            "edge_errors": 3,
+            "total_errors": 52
+          },
+          "risk_gate": {
+            "n": 447,
+            "edge": 36,
+            "edge_errors": 0,
+            "total_errors": 51
+          },
+          "edge_only": {
+            "n": 447,
+            "edge": 447,
+            "edge_errors": 148,
+            "total_errors": 148
+          }
+        },
+        "pixel_shift": {
+          "always_fallback": {
+            "n": 447,
+            "edge": 0,
+            "edge_errors": 0,
+            "total_errors": 216
+          },
+          "fixed_90": {
+            "n": 447,
+            "edge": 108,
+            "edge_errors": 6,
+            "total_errors": 184
+          },
+          "empirical": {
+            "n": 447,
+            "edge": 191,
+            "edge_errors": 31,
+            "total_errors": 172
+          },
+          "risk_gate": {
+            "n": 447,
+            "edge": 108,
+            "edge_errors": 6,
+            "total_errors": 184
+          },
+          "edge_only": {
+            "n": 447,
+            "edge": 447,
+            "edge_errors": 175,
+            "total_errors": 175
+          }
+        }
+      }
+    },
+    {
+      "seed": 1232,
+      "calibration": {
+        "threshold": 0.8,
+        "n": 250,
+        "errors": 1,
+        "upper": 0.027072711235458527
+      },
+      "naive": {
+        "threshold": 0.65,
+        "n": 315,
+        "errors": 11,
+        "upper": 0.06812835948908212
+      },
+      "outcomes": {
+        "clean": {
+          "always_fallback": {
+            "n": 447,
+            "edge": 0,
+            "edge_errors": 0,
+            "total_errors": 2
+          },
+          "fixed_90": {
+            "n": 447,
+            "edge": 165,
+            "edge_errors": 0,
+            "total_errors": 2
+          },
+          "empirical": {
+            "n": 447,
+            "edge": 306,
+            "edge_errors": 7,
+            "total_errors": 8
+          },
+          "risk_gate": {
+            "n": 447,
+            "edge": 236,
+            "edge_errors": 0,
+            "total_errors": 2
+          },
+          "edge_only": {
+            "n": 447,
+            "edge": 447,
+            "edge_errors": 61,
+            "total_errors": 61
+          }
+        },
+        "dim_noise": {
+          "always_fallback": {
+            "n": 447,
+            "edge": 0,
+            "edge_errors": 0,
+            "total_errors": 61
+          },
+          "fixed_90": {
+            "n": 447,
+            "edge": 40,
+            "edge_errors": 0,
+            "total_errors": 61
+          },
+          "empirical": {
+            "n": 447,
+            "edge": 152,
+            "edge_errors": 12,
+            "total_errors": 69
+          },
+          "risk_gate": {
+            "n": 447,
+            "edge": 78,
+            "edge_errors": 1,
+            "total_errors": 62
+          },
+          "edge_only": {
+            "n": 447,
+            "edge": 447,
+            "edge_errors": 171,
+            "total_errors": 171
+          }
+        },
+        "pixel_shift": {
+          "always_fallback": {
+            "n": 447,
+            "edge": 0,
+            "edge_errors": 0,
+            "total_errors": 211
+          },
+          "fixed_90": {
+            "n": 447,
+            "edge": 117,
+            "edge_errors": 25,
+            "total_errors": 200
+          },
+          "empirical": {
+            "n": 447,
+            "edge": 271,
+            "edge_errors": 79,
+            "total_errors": 181
+          },
+          "risk_gate": {
+            "n": 447,
+            "edge": 193,
+            "edge_errors": 47,
+            "total_errors": 185
+          },
+          "edge_only": {
+            "n": 447,
+            "edge": 447,
+            "edge_errors": 182,
+            "total_errors": 182
+          }
+        }
+      }
+    },
+    {
+      "seed": 1233,
+      "calibration": {
+        "threshold": 0.65,
+        "n": 316,
+        "errors": 5,
+        "upper": 0.04180119782972209
+      },
+      "naive": {
+        "threshold": 0.5,
+        "n": 368,
+        "errors": 12,
+        "upper": 0.06202195201826755
+      },
+      "outcomes": {
+        "clean": {
+          "always_fallback": {
+            "n": 447,
+            "edge": 0,
+            "edge_errors": 0,
+            "total_errors": 5
+          },
+          "fixed_90": {
+            "n": 447,
+            "edge": 164,
+            "edge_errors": 1,
+            "total_errors": 6
+          },
+          "empirical": {
+            "n": 447,
+            "edge": 381,
+            "edge_errors": 28,
+            "total_errors": 31
+          },
+          "risk_gate": {
+            "n": 447,
+            "edge": 320,
+            "edge_errors": 12,
+            "total_errors": 16
+          },
+          "edge_only": {
+            "n": 447,
+            "edge": 447,
+            "edge_errors": 53,
+            "total_errors": 53
+          }
+        },
+        "dim_noise": {
+          "always_fallback": {
+            "n": 447,
+            "edge": 0,
+            "edge_errors": 0,
+            "total_errors": 59
+          },
+          "fixed_90": {
+            "n": 447,
+            "edge": 34,
+            "edge_errors": 0,
+            "total_errors": 59
+          },
+          "empirical": {
+            "n": 447,
+            "edge": 262,
+            "edge_errors": 55,
+            "total_errors": 94
+          },
+          "risk_gate": {
+            "n": 447,
+            "edge": 161,
+            "edge_errors": 16,
+            "total_errors": 66
+          },
+          "edge_only": {
+            "n": 447,
+            "edge": 447,
+            "edge_errors": 176,
+            "total_errors": 176
+          }
+        },
+        "pixel_shift": {
+          "always_fallback": {
+            "n": 447,
+            "edge": 0,
+            "edge_errors": 0,
+            "total_errors": 226
+          },
+          "fixed_90": {
+            "n": 447,
+            "edge": 114,
+            "edge_errors": 23,
+            "total_errors": 204
+          },
+          "empirical": {
+            "n": 447,
+            "edge": 374,
+            "edge_errors": 126,
+            "total_errors": 176
+          },
+          "risk_gate": {
+            "n": 447,
+            "edge": 278,
+            "edge_errors": 73,
+            "total_errors": 175
+          },
+          "edge_only": {
+            "n": 447,
+            "edge": 447,
+            "edge_errors": 181,
+            "total_errors": 181
+          }
+        }
+      }
+    },
+    {
+      "seed": 1234,
+      "calibration": {
+        "threshold": 0.8,
+        "n": 263,
+        "errors": 1,
+        "upper": 0.025749366928614285
+      },
+      "naive": {
+        "threshold": 0.65,
+        "n": 319,
+        "errors": 7,
+        "upper": 0.050363213878710976
+      },
+      "outcomes": {
+        "clean": {
+          "always_fallback": {
+            "n": 447,
+            "edge": 0,
+            "edge_errors": 0,
+            "total_errors": 8
+          },
+          "fixed_90": {
+            "n": 447,
+            "edge": 166,
+            "edge_errors": 1,
+            "total_errors": 9
+          },
+          "empirical": {
+            "n": 447,
+            "edge": 312,
+            "edge_errors": 10,
+            "total_errors": 16
+          },
+          "risk_gate": {
+            "n": 447,
+            "edge": 240,
+            "edge_errors": 3,
+            "total_errors": 10
+          },
+          "edge_only": {
+            "n": 447,
+            "edge": 447,
+            "edge_errors": 57,
+            "total_errors": 57
+          }
+        },
+        "dim_noise": {
+          "always_fallback": {
+            "n": 447,
+            "edge": 0,
+            "edge_errors": 0,
+            "total_errors": 51
+          },
+          "fixed_90": {
+            "n": 447,
+            "edge": 35,
+            "edge_errors": 0,
+            "total_errors": 51
+          },
+          "empirical": {
+            "n": 447,
+            "edge": 160,
+            "edge_errors": 18,
+            "total_errors": 61
+          },
+          "risk_gate": {
+            "n": 447,
+            "edge": 76,
+            "edge_errors": 1,
+            "total_errors": 51
+          },
+          "edge_only": {
+            "n": 447,
+            "edge": 447,
+            "edge_errors": 172,
+            "total_errors": 172
+          }
+        },
+        "pixel_shift": {
+          "always_fallback": {
+            "n": 447,
+            "edge": 0,
+            "edge_errors": 0,
+            "total_errors": 198
+          },
+          "fixed_90": {
+            "n": 447,
+            "edge": 94,
+            "edge_errors": 17,
+            "total_errors": 173
+          },
+          "empirical": {
+            "n": 447,
+            "edge": 266,
+            "edge_errors": 71,
+            "total_errors": 159
+          },
+          "risk_gate": {
+            "n": 447,
+            "edge": 173,
+            "edge_errors": 39,
+            "total_errors": 165
+          },
+          "edge_only": {
+            "n": 447,
+            "edge": 447,
+            "edge_errors": 176,
+            "total_errors": 176
+          }
+        }
+      }
+    },
+    {
+      "seed": 1235,
+      "calibration": {
+        "threshold": 0.8,
+        "n": 243,
+        "errors": 3,
+        "upper": 0.04172634528493369
+      },
+      "naive": {
+        "threshold": 0.65,
+        "n": 306,
+        "errors": 10,
+        "upper": 0.06578526403647368
+      },
+      "outcomes": {
+        "clean": {
+          "always_fallback": {
+            "n": 447,
+            "edge": 0,
+            "edge_errors": 0,
+            "total_errors": 6
+          },
+          "fixed_90": {
+            "n": 447,
+            "edge": 162,
+            "edge_errors": 0,
+            "total_errors": 6
+          },
+          "empirical": {
+            "n": 447,
+            "edge": 314,
+            "edge_errors": 7,
+            "total_errors": 11
+          },
+          "risk_gate": {
+            "n": 447,
+            "edge": 240,
+            "edge_errors": 1,
+            "total_errors": 7
+          },
+          "edge_only": {
+            "n": 447,
+            "edge": 447,
+            "edge_errors": 60,
+            "total_errors": 60
+          }
+        },
+        "dim_noise": {
+          "always_fallback": {
+            "n": 447,
+            "edge": 0,
+            "edge_errors": 0,
+            "total_errors": 57
+          },
+          "fixed_90": {
+            "n": 447,
+            "edge": 25,
+            "edge_errors": 0,
+            "total_errors": 57
+          },
+          "empirical": {
+            "n": 447,
+            "edge": 147,
+            "edge_errors": 9,
+            "total_errors": 60
+          },
+          "risk_gate": {
+            "n": 447,
+            "edge": 72,
+            "edge_errors": 1,
+            "total_errors": 57
+          },
+          "edge_only": {
+            "n": 447,
+            "edge": 447,
+            "edge_errors": 154,
+            "total_errors": 154
+          }
+        },
+        "pixel_shift": {
+          "always_fallback": {
+            "n": 447,
+            "edge": 0,
+            "edge_errors": 0,
+            "total_errors": 203
+          },
+          "fixed_90": {
+            "n": 447,
+            "edge": 111,
+            "edge_errors": 22,
+            "total_errors": 173
+          },
+          "empirical": {
+            "n": 447,
+            "edge": 267,
+            "edge_errors": 84,
+            "total_errors": 175
+          },
+          "risk_gate": {
+            "n": 447,
+            "edge": 179,
+            "edge_errors": 47,
+            "total_errors": 174
+          },
+          "edge_only": {
+            "n": 447,
+            "edge": 447,
+            "edge_errors": 187,
+            "total_errors": 187
+          }
+        }
+      }
+    },
+    {
+      "seed": 1236,
+      "calibration": {
+        "threshold": 0.8,
+        "n": 236,
+        "errors": 1,
+        "upper": 0.028658872818545792
+      },
+      "naive": {
+        "threshold": 0.65,
+        "n": 305,
+        "errors": 7,
+        "upper": 0.0526395297481728
+      },
+      "outcomes": {
+        "clean": {
+          "always_fallback": {
+            "n": 447,
+            "edge": 0,
+            "edge_errors": 0,
+            "total_errors": 3
+          },
+          "fixed_90": {
+            "n": 447,
+            "edge": 171,
+            "edge_errors": 1,
+            "total_errors": 4
+          },
+          "empirical": {
+            "n": 447,
+            "edge": 293,
+            "edge_errors": 12,
+            "total_errors": 15
+          },
+          "risk_gate": {
+            "n": 447,
+            "edge": 235,
+            "edge_errors": 3,
+            "total_errors": 6
+          },
+          "edge_only": {
+            "n": 447,
+            "edge": 447,
+            "edge_errors": 73,
+            "total_errors": 73
+          }
+        },
+        "dim_noise": {
+          "always_fallback": {
+            "n": 447,
+            "edge": 0,
+            "edge_errors": 0,
+            "total_errors": 65
+          },
+          "fixed_90": {
+            "n": 447,
+            "edge": 44,
+            "edge_errors": 1,
+            "total_errors": 65
+          },
+          "empirical": {
+            "n": 447,
+            "edge": 161,
+            "edge_errors": 18,
+            "total_errors": 72
+          },
+          "risk_gate": {
+            "n": 447,
+            "edge": 79,
+            "edge_errors": 3,
+            "total_errors": 67
+          },
+          "edge_only": {
+            "n": 447,
+            "edge": 447,
+            "edge_errors": 169,
+            "total_errors": 169
+          }
+        },
+        "pixel_shift": {
+          "always_fallback": {
+            "n": 447,
+            "edge": 0,
+            "edge_errors": 0,
+            "total_errors": 193
+          },
+          "fixed_90": {
+            "n": 447,
+            "edge": 104,
+            "edge_errors": 15,
+            "total_errors": 176
+          },
+          "empirical": {
+            "n": 447,
+            "edge": 263,
+            "edge_errors": 76,
+            "total_errors": 168
+          },
+          "risk_gate": {
+            "n": 447,
+            "edge": 177,
+            "edge_errors": 32,
+            "total_errors": 165
+          },
+          "edge_only": {
+            "n": 447,
+            "edge": 447,
+            "edge_errors": 182,
+            "total_errors": 182
+          }
+        }
+      }
+    },
+    {
+      "seed": 1237,
+      "calibration": {
+        "threshold": 0.8,
+        "n": 247,
+        "errors": 2,
+        "upper": 0.0344975644047678
+      },
+      "naive": {
+        "threshold": 0.65,
+        "n": 313,
+        "errors": 9,
+        "upper": 0.060065616251202394
+      },
+      "outcomes": {
+        "clean": {
+          "always_fallback": {
+            "n": 447,
+            "edge": 0,
+            "edge_errors": 0,
+            "total_errors": 8
+          },
+          "fixed_90": {
+            "n": 447,
+            "edge": 165,
+            "edge_errors": 1,
+            "total_errors": 9
+          },
+          "empirical": {
+            "n": 447,
+            "edge": 319,
+            "edge_errors": 19,
+            "total_errors": 25
+          },
+          "risk_gate": {
+            "n": 447,
+            "edge": 246,
+            "edge_errors": 4,
+            "total_errors": 12
+          },
+          "edge_only": {
+            "n": 447,
+            "edge": 447,
+            "edge_errors": 65,
+            "total_errors": 65
+          }
+        },
+        "dim_noise": {
+          "always_fallback": {
+            "n": 447,
+            "edge": 0,
+            "edge_errors": 0,
+            "total_errors": 65
+          },
+          "fixed_90": {
+            "n": 447,
+            "edge": 30,
+            "edge_errors": 0,
+            "total_errors": 65
+          },
+          "empirical": {
+            "n": 447,
+            "edge": 154,
+            "edge_errors": 17,
+            "total_errors": 75
+          },
+          "risk_gate": {
+            "n": 447,
+            "edge": 69,
+            "edge_errors": 4,
+            "total_errors": 68
+          },
+          "edge_only": {
+            "n": 447,
+            "edge": 447,
+            "edge_errors": 178,
+            "total_errors": 178
+          }
+        },
+        "pixel_shift": {
+          "always_fallback": {
+            "n": 447,
+            "edge": 0,
+            "edge_errors": 0,
+            "total_errors": 187
+          },
+          "fixed_90": {
+            "n": 447,
+            "edge": 127,
+            "edge_errors": 21,
+            "total_errors": 164
+          },
+          "empirical": {
+            "n": 447,
+            "edge": 276,
+            "edge_errors": 68,
+            "total_errors": 154
+          },
+          "risk_gate": {
+            "n": 447,
+            "edge": 200,
+            "edge_errors": 42,
+            "total_errors": 154
+          },
+          "edge_only": {
+            "n": 447,
+            "edge": 447,
+            "edge_errors": 163,
+            "total_errors": 163
+          }
+        }
+      }
+    },
+    {
+      "seed": 1238,
+      "calibration": {
+        "threshold": 0.8,
+        "n": 236,
+        "errors": 0,
+        "upper": 0.020081605752660873
+      },
+      "naive": {
+        "threshold": 0.65,
+        "n": 306,
+        "errors": 9,
+        "upper": 0.06141678729167235
+      },
+      "outcomes": {
+        "clean": {
+          "always_fallback": {
+            "n": 447,
+            "edge": 0,
+            "edge_errors": 0,
+            "total_errors": 3
+          },
+          "fixed_90": {
+            "n": 447,
+            "edge": 145,
+            "edge_errors": 0,
+            "total_errors": 3
+          },
+          "empirical": {
+            "n": 447,
+            "edge": 299,
+            "edge_errors": 5,
+            "total_errors": 8
+          },
+          "risk_gate": {
+            "n": 447,
+            "edge": 230,
+            "edge_errors": 1,
+            "total_errors": 4
+          },
+          "edge_only": {
+            "n": 447,
+            "edge": 447,
+            "edge_errors": 48,
+            "total_errors": 48
+          }
+        },
+        "dim_noise": {
+          "always_fallback": {
+            "n": 447,
+            "edge": 0,
+            "edge_errors": 0,
+            "total_errors": 61
+          },
+          "fixed_90": {
+            "n": 447,
+            "edge": 35,
+            "edge_errors": 0,
+            "total_errors": 61
+          },
+          "empirical": {
+            "n": 447,
+            "edge": 137,
+            "edge_errors": 14,
+            "total_errors": 67
+          },
+          "risk_gate": {
+            "n": 447,
+            "edge": 73,
+            "edge_errors": 1,
+            "total_errors": 61
+          },
+          "edge_only": {
+            "n": 447,
+            "edge": 447,
+            "edge_errors": 177,
+            "total_errors": 177
+          }
+        },
+        "pixel_shift": {
+          "always_fallback": {
+            "n": 447,
+            "edge": 0,
+            "edge_errors": 0,
+            "total_errors": 191
+          },
+          "fixed_90": {
+            "n": 447,
+            "edge": 95,
+            "edge_errors": 15,
+            "total_errors": 176
+          },
+          "empirical": {
+            "n": 447,
+            "edge": 261,
+            "edge_errors": 70,
+            "total_errors": 160
+          },
+          "risk_gate": {
+            "n": 447,
+            "edge": 162,
+            "edge_errors": 34,
+            "total_errors": 171
+          },
+          "edge_only": {
+            "n": 447,
+            "edge": 447,
+            "edge_errors": 167,
+            "total_errors": 167
+          }
+        }
+      }
+    },
+    {
+      "seed": 1239,
+      "calibration": {
+        "threshold": 0.9,
+        "n": 172,
+        "errors": 2,
+        "upper": 0.0492510627122927
+      },
+      "naive": {
+        "threshold": 0.65,
+        "n": 312,
+        "errors": 13,
+        "upper": 0.07708940806128226
+      },
+      "outcomes": {
+        "clean": {
+          "always_fallback": {
+            "n": 447,
+            "edge": 0,
+            "edge_errors": 0,
+            "total_errors": 5
+          },
+          "fixed_90": {
+            "n": 447,
+            "edge": 162,
+            "edge_errors": 0,
+            "total_errors": 5
+          },
+          "empirical": {
+            "n": 447,
+            "edge": 318,
+            "edge_errors": 18,
+            "total_errors": 20
+          },
+          "risk_gate": {
+            "n": 447,
+            "edge": 162,
+            "edge_errors": 0,
+            "total_errors": 5
+          },
+          "edge_only": {
+            "n": 447,
+            "edge": 447,
+            "edge_errors": 73,
+            "total_errors": 73
+          }
+        },
+        "dim_noise": {
+          "always_fallback": {
+            "n": 447,
+            "edge": 0,
+            "edge_errors": 0,
+            "total_errors": 64
+          },
+          "fixed_90": {
+            "n": 447,
+            "edge": 37,
+            "edge_errors": 0,
+            "total_errors": 63
+          },
+          "empirical": {
+            "n": 447,
+            "edge": 152,
+            "edge_errors": 10,
+            "total_errors": 70
+          },
+          "risk_gate": {
+            "n": 447,
+            "edge": 37,
+            "edge_errors": 0,
+            "total_errors": 63
+          },
+          "edge_only": {
+            "n": 447,
+            "edge": 447,
+            "edge_errors": 172,
+            "total_errors": 172
+          }
+        },
+        "pixel_shift": {
+          "always_fallback": {
+            "n": 447,
+            "edge": 0,
+            "edge_errors": 0,
+            "total_errors": 200
+          },
+          "fixed_90": {
+            "n": 447,
+            "edge": 89,
+            "edge_errors": 19,
+            "total_errors": 179
+          },
+          "empirical": {
+            "n": 447,
+            "edge": 272,
+            "edge_errors": 93,
+            "total_errors": 184
+          },
+          "risk_gate": {
+            "n": 447,
+            "edge": 89,
+            "edge_errors": 19,
+            "total_errors": 179
+          },
+          "edge_only": {
+            "n": 447,
+            "edge": 447,
+            "edge_errors": 205,
+            "total_errors": 205
+          }
+        }
+      }
+    },
+    {
+      "seed": 1240,
+      "calibration": {
+        "threshold": 0.9,
+        "n": 173,
+        "errors": 1,
+        "upper": 0.03891982070271303
+      },
+      "naive": {
+        "threshold": 0.8,
+        "n": 250,
+        "errors": 5,
+        "upper": 0.052651344776700325
+      },
+      "outcomes": {
+        "clean": {
+          "always_fallback": {
+            "n": 447,
+            "edge": 0,
+            "edge_errors": 0,
+            "total_errors": 7
+          },
+          "fixed_90": {
+            "n": 447,
+            "edge": 156,
+            "edge_errors": 0,
+            "total_errors": 7
+          },
+          "empirical": {
+            "n": 447,
+            "edge": 238,
+            "edge_errors": 1,
+            "total_errors": 8
+          },
+          "risk_gate": {
+            "n": 447,
+            "edge": 156,
+            "edge_errors": 0,
+            "total_errors": 7
+          },
+          "edge_only": {
+            "n": 447,
+            "edge": 447,
+            "edge_errors": 51,
+            "total_errors": 51
+          }
+        },
+        "dim_noise": {
+          "always_fallback": {
+            "n": 447,
+            "edge": 0,
+            "edge_errors": 0,
+            "total_errors": 63
+          },
+          "fixed_90": {
+            "n": 447,
+            "edge": 34,
+            "edge_errors": 1,
+            "total_errors": 63
+          },
+          "empirical": {
+            "n": 447,
+            "edge": 83,
+            "edge_errors": 2,
+            "total_errors": 61
+          },
+          "risk_gate": {
+            "n": 447,
+            "edge": 34,
+            "edge_errors": 1,
+            "total_errors": 63
+          },
+          "edge_only": {
+            "n": 447,
+            "edge": 447,
+            "edge_errors": 172,
+            "total_errors": 172
+          }
+        },
+        "pixel_shift": {
+          "always_fallback": {
+            "n": 447,
+            "edge": 0,
+            "edge_errors": 0,
+            "total_errors": 209
+          },
+          "fixed_90": {
+            "n": 447,
+            "edge": 118,
+            "edge_errors": 26,
+            "total_errors": 179
+          },
+          "empirical": {
+            "n": 447,
+            "edge": 179,
+            "edge_errors": 45,
+            "total_errors": 177
+          },
+          "risk_gate": {
+            "n": 447,
+            "edge": 118,
+            "edge_errors": 26,
+            "total_errors": 179
+          },
+          "edge_only": {
+            "n": 447,
+            "edge": 447,
+            "edge_errors": 202,
+            "total_errors": 202
+          }
+        }
+      }
+    },
+    {
+      "seed": 1241,
+      "calibration": {
+        "threshold": 0.8,
+        "n": 231,
+        "errors": 3,
+        "upper": 0.04385972258466118
+      },
+      "naive": {
+        "threshold": 0.65,
+        "n": 306,
+        "errors": 12,
+        "upper": 0.07435671319789372
+      },
+      "outcomes": {
+        "clean": {
+          "always_fallback": {
+            "n": 447,
+            "edge": 0,
+            "edge_errors": 0,
+            "total_errors": 7
+          },
+          "fixed_90": {
+            "n": 447,
+            "edge": 174,
+            "edge_errors": 2,
+            "total_errors": 8
+          },
+          "empirical": {
+            "n": 447,
+            "edge": 326,
+            "edge_errors": 13,
+            "total_errors": 16
+          },
+          "risk_gate": {
+            "n": 447,
+            "edge": 269,
+            "edge_errors": 4,
+            "total_errors": 10
+          },
+          "edge_only": {
+            "n": 447,
+            "edge": 447,
+            "edge_errors": 58,
+            "total_errors": 58
+          }
+        },
+        "dim_noise": {
+          "always_fallback": {
+            "n": 447,
+            "edge": 0,
+            "edge_errors": 0,
+            "total_errors": 64
+          },
+          "fixed_90": {
+            "n": 447,
+            "edge": 43,
+            "edge_errors": 1,
+            "total_errors": 65
+          },
+          "empirical": {
+            "n": 447,
+            "edge": 153,
+            "edge_errors": 9,
+            "total_errors": 67
+          },
+          "risk_gate": {
+            "n": 447,
+            "edge": 86,
+            "edge_errors": 3,
+            "total_errors": 65
+          },
+          "edge_only": {
+            "n": 447,
+            "edge": 447,
+            "edge_errors": 163,
+            "total_errors": 163
+          }
+        },
+        "pixel_shift": {
+          "always_fallback": {
+            "n": 447,
+            "edge": 0,
+            "edge_errors": 0,
+            "total_errors": 225
+          },
+          "fixed_90": {
+            "n": 447,
+            "edge": 106,
+            "edge_errors": 13,
+            "total_errors": 198
+          },
+          "empirical": {
+            "n": 447,
+            "edge": 268,
+            "edge_errors": 66,
+            "total_errors": 176
+          },
+          "risk_gate": {
+            "n": 447,
+            "edge": 195,
+            "edge_errors": 35,
+            "total_errors": 180
+          },
+          "edge_only": {
+            "n": 447,
+            "edge": 447,
+            "edge_errors": 171,
+            "total_errors": 171
+          }
+        }
+      }
+    },
+    {
+      "seed": 1242,
+      "calibration": {
+        "threshold": 0.8,
+        "n": 238,
+        "errors": 1,
+        "upper": 0.028420994097774408
+      },
+      "naive": {
+        "threshold": 0.8,
+        "n": 238,
+        "errors": 1,
+        "upper": 0.028420994097774408
+      },
+      "outcomes": {
+        "clean": {
+          "always_fallback": {
+            "n": 447,
+            "edge": 0,
+            "edge_errors": 0,
+            "total_errors": 8
+          },
+          "fixed_90": {
+            "n": 447,
+            "edge": 161,
+            "edge_errors": 1,
+            "total_errors": 9
+          },
+          "empirical": {
+            "n": 447,
+            "edge": 245,
+            "edge_errors": 3,
+            "total_errors": 9
+          },
+          "risk_gate": {
+            "n": 447,
+            "edge": 245,
+            "edge_errors": 3,
+            "total_errors": 9
+          },
+          "edge_only": {
+            "n": 447,
+            "edge": 447,
+            "edge_errors": 64,
+            "total_errors": 64
+          }
+        },
+        "dim_noise": {
+          "always_fallback": {
+            "n": 447,
+            "edge": 0,
+            "edge_errors": 0,
+            "total_errors": 63
+          },
+          "fixed_90": {
+            "n": 447,
+            "edge": 36,
+            "edge_errors": 0,
+            "total_errors": 63
+          },
+          "empirical": {
+            "n": 447,
+            "edge": 85,
+            "edge_errors": 4,
+            "total_errors": 65
+          },
+          "risk_gate": {
+            "n": 447,
+            "edge": 85,
+            "edge_errors": 4,
+            "total_errors": 65
+          },
+          "edge_only": {
+            "n": 447,
+            "edge": 447,
+            "edge_errors": 173,
+            "total_errors": 173
+          }
+        },
+        "pixel_shift": {
+          "always_fallback": {
+            "n": 447,
+            "edge": 0,
+            "edge_errors": 0,
+            "total_errors": 220
+          },
+          "fixed_90": {
+            "n": 447,
+            "edge": 98,
+            "edge_errors": 14,
+            "total_errors": 191
+          },
+          "empirical": {
+            "n": 447,
+            "edge": 187,
+            "edge_errors": 40,
+            "total_errors": 170
+          },
+          "risk_gate": {
+            "n": 447,
+            "edge": 187,
+            "edge_errors": 40,
+            "total_errors": 170
+          },
+          "edge_only": {
+            "n": 447,
+            "edge": 447,
+            "edge_errors": 161,
+            "total_errors": 161
+          }
+        }
+      }
+    },
+    {
+      "seed": 1243,
+      "calibration": {
+        "threshold": 0.8,
+        "n": 238,
+        "errors": 4,
+        "upper": 0.04904682076826552
+      },
+      "naive": {
+        "threshold": 0.65,
+        "n": 308,
+        "errors": 11,
+        "upper": 0.0696492004008692
+      },
+      "outcomes": {
+        "clean": {
+          "always_fallback": {
+            "n": 447,
+            "edge": 0,
+            "edge_errors": 0,
+            "total_errors": 7
+          },
+          "fixed_90": {
+            "n": 447,
+            "edge": 175,
+            "edge_errors": 0,
+            "total_errors": 7
+          },
+          "empirical": {
+            "n": 447,
+            "edge": 311,
+            "edge_errors": 7,
+            "total_errors": 13
+          },
+          "risk_gate": {
+            "n": 447,
+            "edge": 262,
+            "edge_errors": 1,
+            "total_errors": 8
+          },
+          "edge_only": {
+            "n": 447,
+            "edge": 447,
+            "edge_errors": 51,
+            "total_errors": 51
+          }
+        },
+        "dim_noise": {
+          "always_fallback": {
+            "n": 447,
+            "edge": 0,
+            "edge_errors": 0,
+            "total_errors": 45
+          },
+          "fixed_90": {
+            "n": 447,
+            "edge": 33,
+            "edge_errors": 0,
+            "total_errors": 45
+          },
+          "empirical": {
+            "n": 447,
+            "edge": 138,
+            "edge_errors": 10,
+            "total_errors": 50
+          },
+          "risk_gate": {
+            "n": 447,
+            "edge": 66,
+            "edge_errors": 1,
+            "total_errors": 46
+          },
+          "edge_only": {
+            "n": 447,
+            "edge": 447,
+            "edge_errors": 161,
+            "total_errors": 161
+          }
+        },
+        "pixel_shift": {
+          "always_fallback": {
+            "n": 447,
+            "edge": 0,
+            "edge_errors": 0,
+            "total_errors": 204
+          },
+          "fixed_90": {
+            "n": 447,
+            "edge": 104,
+            "edge_errors": 11,
+            "total_errors": 194
+          },
+          "empirical": {
+            "n": 447,
+            "edge": 282,
+            "edge_errors": 71,
+            "total_errors": 158
+          },
+          "risk_gate": {
+            "n": 447,
+            "edge": 197,
+            "edge_errors": 38,
+            "total_errors": 175
+          },
+          "edge_only": {
+            "n": 447,
+            "edge": 447,
+            "edge_errors": 164,
+            "total_errors": 164
+          }
+        }
+      }
+    },
+    {
+      "seed": 1244,
+      "calibration": {
+        "threshold": 0.65,
+        "n": 306,
+        "errors": 5,
+        "upper": 0.04314848061583527
+      },
+      "naive": {
+        "threshold": 0.5,
+        "n": 370,
+        "errors": 11,
+        "upper": 0.058151144506629136
+      },
+      "outcomes": {
+        "clean": {
+          "always_fallback": {
+            "n": 447,
+            "edge": 0,
+            "edge_errors": 0,
+            "total_errors": 4
+          },
+          "fixed_90": {
+            "n": 447,
+            "edge": 164,
+            "edge_errors": 1,
+            "total_errors": 5
+          },
+          "empirical": {
+            "n": 447,
+            "edge": 375,
+            "edge_errors": 29,
+            "total_errors": 31
+          },
+          "risk_gate": {
+            "n": 447,
+            "edge": 304,
+            "edge_errors": 7,
+            "total_errors": 9
+          },
+          "edge_only": {
+            "n": 447,
+            "edge": 447,
+            "edge_errors": 61,
+            "total_errors": 61
+          }
+        },
+        "dim_noise": {
+          "always_fallback": {
+            "n": 447,
+            "edge": 0,
+            "edge_errors": 0,
+            "total_errors": 72
+          },
+          "fixed_90": {
+            "n": 447,
+            "edge": 35,
+            "edge_errors": 0,
+            "total_errors": 72
+          },
+          "empirical": {
+            "n": 447,
+            "edge": 240,
+            "edge_errors": 54,
+            "total_errors": 104
+          },
+          "risk_gate": {
+            "n": 447,
+            "edge": 159,
+            "edge_errors": 25,
+            "total_errors": 83
+          },
+          "edge_only": {
+            "n": 447,
+            "edge": 447,
+            "edge_errors": 183,
+            "total_errors": 183
+          }
+        },
+        "pixel_shift": {
+          "always_fallback": {
+            "n": 447,
+            "edge": 0,
+            "edge_errors": 0,
+            "total_errors": 215
+          },
+          "fixed_90": {
+            "n": 447,
+            "edge": 116,
+            "edge_errors": 17,
+            "total_errors": 184
+          },
+          "empirical": {
+            "n": 447,
+            "edge": 357,
+            "edge_errors": 100,
+            "total_errors": 161
+          },
+          "risk_gate": {
+            "n": 447,
+            "edge": 282,
+            "edge_errors": 66,
+            "total_errors": 162
+          },
+          "edge_only": {
+            "n": 447,
+            "edge": 447,
+            "edge_errors": 162,
+            "total_errors": 162
+          }
+        }
+      }
+    },
+    {
+      "seed": 1245,
+      "calibration": {
+        "threshold": 0.8,
+        "n": 236,
+        "errors": 3,
+        "upper": 0.04294486043919877
+      },
+      "naive": {
+        "threshold": 0.65,
+        "n": 316,
+        "errors": 13,
+        "upper": 0.07613160103341558
+      },
+      "outcomes": {
+        "clean": {
+          "always_fallback": {
+            "n": 447,
+            "edge": 0,
+            "edge_errors": 0,
+            "total_errors": 10
+          },
+          "fixed_90": {
+            "n": 447,
+            "edge": 181,
+            "edge_errors": 1,
+            "total_errors": 10
+          },
+          "empirical": {
+            "n": 447,
+            "edge": 307,
+            "edge_errors": 7,
+            "total_errors": 13
+          },
+          "risk_gate": {
+            "n": 447,
+            "edge": 247,
+            "edge_errors": 1,
+            "total_errors": 10
+          },
+          "edge_only": {
+            "n": 447,
+            "edge": 447,
+            "edge_errors": 63,
+            "total_errors": 63
+          }
+        },
+        "dim_noise": {
+          "always_fallback": {
+            "n": 447,
+            "edge": 0,
+            "edge_errors": 0,
+            "total_errors": 59
+          },
+          "fixed_90": {
+            "n": 447,
+            "edge": 36,
+            "edge_errors": 0,
+            "total_errors": 59
+          },
+          "empirical": {
+            "n": 447,
+            "edge": 169,
+            "edge_errors": 9,
+            "total_errors": 59
+          },
+          "risk_gate": {
+            "n": 447,
+            "edge": 83,
+            "edge_errors": 0,
+            "total_errors": 59
+          },
+          "edge_only": {
+            "n": 447,
+            "edge": 447,
+            "edge_errors": 139,
+            "total_errors": 139
+          }
+        },
+        "pixel_shift": {
+          "always_fallback": {
+            "n": 447,
+            "edge": 0,
+            "edge_errors": 0,
+            "total_errors": 226
+          },
+          "fixed_90": {
+            "n": 447,
+            "edge": 116,
+            "edge_errors": 18,
+            "total_errors": 179
+          },
+          "empirical": {
+            "n": 447,
+            "edge": 263,
+            "edge_errors": 70,
+            "total_errors": 168
+          },
+          "risk_gate": {
+            "n": 447,
+            "edge": 191,
+            "edge_errors": 37,
+            "total_errors": 171
+          },
+          "edge_only": {
+            "n": 447,
+            "edge": 447,
+            "edge_errors": 172,
+            "total_errors": 172
+          }
+        }
+      }
+    },
+    {
+      "seed": 1246,
+      "calibration": {
+        "threshold": 0.8,
+        "n": 250,
+        "errors": 3,
+        "upper": 0.0405750627203476
+      },
+      "naive": {
+        "threshold": 0.65,
+        "n": 307,
+        "errors": 8,
+        "upper": 0.05679950108767439
+      },
+      "outcomes": {
+        "clean": {
+          "always_fallback": {
+            "n": 447,
+            "edge": 0,
+            "edge_errors": 0,
+            "total_errors": 5
+          },
+          "fixed_90": {
+            "n": 447,
+            "edge": 156,
+            "edge_errors": 1,
+            "total_errors": 5
+          },
+          "empirical": {
+            "n": 447,
+            "edge": 308,
+            "edge_errors": 9,
+            "total_errors": 13
+          },
+          "risk_gate": {
+            "n": 447,
+            "edge": 240,
+            "edge_errors": 3,
+            "total_errors": 7
+          },
+          "edge_only": {
+            "n": 447,
+            "edge": 447,
+            "edge_errors": 60,
+            "total_errors": 60
+          }
+        },
+        "dim_noise": {
+          "always_fallback": {
+            "n": 447,
+            "edge": 0,
+            "edge_errors": 0,
+            "total_errors": 68
+          },
+          "fixed_90": {
+            "n": 447,
+            "edge": 29,
+            "edge_errors": 0,
+            "total_errors": 68
+          },
+          "empirical": {
+            "n": 447,
+            "edge": 157,
+            "edge_errors": 18,
+            "total_errors": 77
+          },
+          "risk_gate": {
+            "n": 447,
+            "edge": 75,
+            "edge_errors": 4,
+            "total_errors": 70
+          },
+          "edge_only": {
+            "n": 447,
+            "edge": 447,
+            "edge_errors": 165,
+            "total_errors": 165
+          }
+        },
+        "pixel_shift": {
+          "always_fallback": {
+            "n": 447,
+            "edge": 0,
+            "edge_errors": 0,
+            "total_errors": 211
+          },
+          "fixed_90": {
+            "n": 447,
+            "edge": 111,
+            "edge_errors": 25,
+            "total_errors": 188
+          },
+          "empirical": {
+            "n": 447,
+            "edge": 264,
+            "edge_errors": 83,
+            "total_errors": 173
+          },
+          "risk_gate": {
+            "n": 447,
+            "edge": 191,
+            "edge_errors": 49,
+            "total_errors": 175
+          },
+          "edge_only": {
+            "n": 447,
+            "edge": 447,
+            "edge_errors": 197,
+            "total_errors": 197
+          }
+        }
+      }
+    },
+    {
+      "seed": 1247,
+      "calibration": {
+        "threshold": 0.8,
+        "n": 247,
+        "errors": 1,
+        "upper": 0.027397645822593273
+      },
+      "naive": {
+        "threshold": 0.65,
+        "n": 303,
+        "errors": 14,
+        "upper": 0.08355025940044454
+      },
+      "outcomes": {
+        "clean": {
+          "always_fallback": {
+            "n": 447,
+            "edge": 0,
+            "edge_errors": 0,
+            "total_errors": 6
+          },
+          "fixed_90": {
+            "n": 447,
+            "edge": 175,
+            "edge_errors": 0,
+            "total_errors": 6
+          },
+          "empirical": {
+            "n": 447,
+            "edge": 309,
+            "edge_errors": 2,
+            "total_errors": 6
+          },
+          "risk_gate": {
+            "n": 447,
+            "edge": 252,
+            "edge_errors": 0,
+            "total_errors": 5
+          },
+          "edge_only": {
+            "n": 447,
+            "edge": 447,
+            "edge_errors": 55,
+            "total_errors": 55
+          }
+        },
+        "dim_noise": {
+          "always_fallback": {
+            "n": 447,
+            "edge": 0,
+            "edge_errors": 0,
+            "total_errors": 68
+          },
+          "fixed_90": {
+            "n": 447,
+            "edge": 35,
+            "edge_errors": 1,
+            "total_errors": 69
+          },
+          "empirical": {
+            "n": 447,
+            "edge": 156,
+            "edge_errors": 20,
+            "total_errors": 81
+          },
+          "risk_gate": {
+            "n": 447,
+            "edge": 85,
+            "edge_errors": 5,
+            "total_errors": 71
+          },
+          "edge_only": {
+            "n": 447,
+            "edge": 447,
+            "edge_errors": 159,
+            "total_errors": 159
+          }
+        },
+        "pixel_shift": {
+          "always_fallback": {
+            "n": 447,
+            "edge": 0,
+            "edge_errors": 0,
+            "total_errors": 203
+          },
+          "fixed_90": {
+            "n": 447,
+            "edge": 119,
+            "edge_errors": 19,
+            "total_errors": 177
+          },
+          "empirical": {
+            "n": 447,
+            "edge": 276,
+            "edge_errors": 78,
+            "total_errors": 164
+          },
+          "risk_gate": {
+            "n": 447,
+            "edge": 191,
+            "edge_errors": 36,
+            "total_errors": 164
+          },
+          "edge_only": {
+            "n": 447,
+            "edge": 447,
+            "edge_errors": 179,
+            "total_errors": 179
+          }
+        }
+      }
+    },
+    {
+      "seed": 1248,
+      "calibration": {
+        "threshold": 0.8,
+        "n": 243,
+        "errors": 1,
+        "upper": 0.027843221730021597
+      },
+      "naive": {
+        "threshold": 0.65,
+        "n": 300,
+        "errors": 11,
+        "upper": 0.07147259961156481
+      },
+      "outcomes": {
+        "clean": {
+          "always_fallback": {
+            "n": 447,
+            "edge": 0,
+            "edge_errors": 0,
+            "total_errors": 3
+          },
+          "fixed_90": {
+            "n": 447,
+            "edge": 171,
+            "edge_errors": 1,
+            "total_errors": 3
+          },
+          "empirical": {
+            "n": 447,
+            "edge": 302,
+            "edge_errors": 13,
+            "total_errors": 15
+          },
+          "risk_gate": {
+            "n": 447,
+            "edge": 237,
+            "edge_errors": 3,
+            "total_errors": 5
+          },
+          "edge_only": {
+            "n": 447,
+            "edge": 447,
+            "edge_errors": 61,
+            "total_errors": 61
+          }
+        },
+        "dim_noise": {
+          "always_fallback": {
+            "n": 447,
+            "edge": 0,
+            "edge_errors": 0,
+            "total_errors": 59
+          },
+          "fixed_90": {
+            "n": 447,
+            "edge": 30,
+            "edge_errors": 0,
+            "total_errors": 59
+          },
+          "empirical": {
+            "n": 447,
+            "edge": 145,
+            "edge_errors": 16,
+            "total_errors": 69
+          },
+          "risk_gate": {
+            "n": 447,
+            "edge": 65,
+            "edge_errors": 1,
+            "total_errors": 59
+          },
+          "edge_only": {
+            "n": 447,
+            "edge": 447,
+            "edge_errors": 181,
+            "total_errors": 181
+          }
+        },
+        "pixel_shift": {
+          "always_fallback": {
+            "n": 447,
+            "edge": 0,
+            "edge_errors": 0,
+            "total_errors": 209
+          },
+          "fixed_90": {
+            "n": 447,
+            "edge": 129,
+            "edge_errors": 19,
+            "total_errors": 174
+          },
+          "empirical": {
+            "n": 447,
+            "edge": 274,
+            "edge_errors": 74,
+            "total_errors": 170
+          },
+          "risk_gate": {
+            "n": 447,
+            "edge": 197,
+            "edge_errors": 38,
+            "total_errors": 160
+          },
+          "edge_only": {
+            "n": 447,
+            "edge": 447,
+            "edge_errors": 184,
+            "total_errors": 184
+          }
+        }
+      }
+    },
+    {
+      "seed": 1249,
+      "calibration": {
+        "threshold": 0.8,
+        "n": 255,
+        "errors": 3,
+        "upper": 0.039790858414520604
+      },
+      "naive": {
+        "threshold": 0.8,
+        "n": 255,
+        "errors": 3,
+        "upper": 0.039790858414520604
+      },
+      "outcomes": {
+        "clean": {
+          "always_fallback": {
+            "n": 447,
+            "edge": 0,
+            "edge_errors": 0,
+            "total_errors": 3
+          },
+          "fixed_90": {
+            "n": 447,
+            "edge": 172,
+            "edge_errors": 2,
+            "total_errors": 4
+          },
+          "empirical": {
+            "n": 447,
+            "edge": 243,
+            "edge_errors": 3,
+            "total_errors": 5
+          },
+          "risk_gate": {
+            "n": 447,
+            "edge": 243,
+            "edge_errors": 3,
+            "total_errors": 5
+          },
+          "edge_only": {
+            "n": 447,
+            "edge": 447,
+            "edge_errors": 62,
+            "total_errors": 62
+          }
+        },
+        "dim_noise": {
+          "always_fallback": {
+            "n": 447,
+            "edge": 0,
+            "edge_errors": 0,
+            "total_errors": 47
+          },
+          "fixed_90": {
+            "n": 447,
+            "edge": 24,
+            "edge_errors": 0,
+            "total_errors": 47
+          },
+          "empirical": {
+            "n": 447,
+            "edge": 67,
+            "edge_errors": 1,
+            "total_errors": 48
+          },
+          "risk_gate": {
+            "n": 447,
+            "edge": 67,
+            "edge_errors": 1,
+            "total_errors": 48
+          },
+          "edge_only": {
+            "n": 447,
+            "edge": 447,
+            "edge_errors": 167,
+            "total_errors": 167
+          }
+        },
+        "pixel_shift": {
+          "always_fallback": {
+            "n": 447,
+            "edge": 0,
+            "edge_errors": 0,
+            "total_errors": 220
+          },
+          "fixed_90": {
+            "n": 447,
+            "edge": 112,
+            "edge_errors": 21,
+            "total_errors": 195
+          },
+          "empirical": {
+            "n": 447,
+            "edge": 197,
+            "edge_errors": 47,
+            "total_errors": 189
+          },
+          "risk_gate": {
+            "n": 447,
+            "edge": 197,
+            "edge_errors": 47,
+            "total_errors": 189
+          },
+          "edge_only": {
+            "n": 447,
+            "edge": 447,
+            "edge_errors": 190,
+            "total_errors": 190
+          }
+        }
+      }
+    }
+  ]
+}

@@ -46,6 +46,11 @@ An offline research lab for agents that must decide when to recheck evidence, wh
 - **Crash-recovery experiments:** compare retry policies, durable identities and atomic receipts using isolated SQLite processes. [Methods and code](https://github.com/imrankhan1294/planexpiry-lab/blob/main/durable-intent.py)
 - **Forecasting and calibration:** use public electricity-demand data and synthetic shifted scenarios to test whether uncertainty intervals stay reliable when feedback arrives late. [Forecast study](https://github.com/imrankhan1294/planexpiry-lab/tree/main/research/forecast-feedback)
 
+### [Risk-gated edge inference](https://github.com/imrankhan1294/imrankhan1294/tree/main/projects/risk-gated-cascade)
+**Applied ML · selective inference · exact-binomial risk control · distribution shift**
+
+A reproducible local two-model cascade for digit recognition. A calibrated gate avoids **53.56% of fallback invocations** on 20 repeated clean test splits, with 98.36% end-to-end accuracy versus 98.81% for always using the fallback. A one-pixel shift raises the accepted edge error to 21.70%, illustrating why calibration does not transfer automatically to changed inputs. [Results and limitations](https://github.com/imrankhan1294/imrankhan1294/tree/main/projects/risk-gated-cascade#measured-results)
+
 ### [Migration Parity Lab](https://github.com/imrankhan1294/migration-parity-lab)
 **Data engineering, database validation and ML-based drift triage**
 
