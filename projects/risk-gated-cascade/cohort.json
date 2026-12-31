@@ -1,0 +1,214 @@
+{
+  "seed": 1230,
+  "fit": 2700,
+  "calibration_count": 1123,
+  "test_count": 1797,
+  "data_sources": {
+    "optdigits.tra": "e1b683cc211604fe8fd8c4417e6a69f31380e0c61d4af22e93cc21e9257ffedd",
+    "optdigits.tes": "6ebb3d2fee246a4e99363262ddf8a00a3c41bee6014c373ed9d9216ba7f651b8"
+  },
+  "sklearn_test_exact_match": true,
+  "grid": [
+    0.5,
+    0.65,
+    0.8,
+    0.9,
+    0.95,
+    0.98
+  ],
+  "alpha": 0.05,
+  "risk": 0.05,
+  "risk_gate": {
+    "threshold": 0.65,
+    "n": 930,
+    "errors": 26,
+    "upper": 0.04372501157574166
+  },
+  "empirical_gate": {
+    "threshold": 0.65,
+    "n": 930,
+    "errors": 26,
+    "upper": 0.04372501157574166
+  },
+  "calibration_grid": [
+    {
+      "threshold": 0.5,
+      "n": 1039,
+      "errors": 53,
+      "upper": 0.06972202985999489
+    },
+    {
+      "threshold": 0.65,
+      "n": 930,
+      "errors": 26,
+      "upper": 0.04372501157574166
+    },
+    {
+      "threshold": 0.8,
+      "n": 760,
+      "errors": 8,
+      "upper": 0.023162523548711452
+    },
+    {
+      "threshold": 0.9,
+      "n": 586,
+      "errors": 1,
+      "upper": 0.011627385258119285
+    },
+    {
+      "threshold": 0.95,
+      "n": 438,
+      "errors": 0,
+      "upper": 0.010870827260489461
+    },
+    {
+      "threshold": 0.98,
+      "n": 251,
+      "errors": 0,
+      "upper": 0.018892920817200235
+    }
+  ],
+  "quality": {
+    "clean": {
+      "always_fallback": {
+        "n": 1797,
+        "edge": 0,
+        "edge_errors": 0,
+        "total_errors": 40,
+        "edge_error_rate": null,
+        "accuracy": 0.9777406789092933,
+        "fallback_calls": 1797
+      },
+      "fixed_90": {
+        "n": 1797,
+        "edge": 935,
+        "edge_errors": 14,
+        "total_errors": 47,
+        "edge_error_rate": 0.014973262032085561,
+        "accuracy": 0.9738452977184195,
+        "fallback_calls": 862
+      },
+      "empirical": {
+        "n": 1797,
+        "edge": 1405,
+        "edge_errors": 79,
+        "total_errors": 99,
+        "edge_error_rate": 0.056227758007117434,
+        "accuracy": 0.9449081803005008,
+        "fallback_calls": 392
+      },
+      "risk_gate": {
+        "n": 1797,
+        "edge": 1405,
+        "edge_errors": 79,
+        "total_errors": 99,
+        "edge_error_rate": 0.056227758007117434,
+        "accuracy": 0.9449081803005008,
+        "fallback_calls": 392
+      },
+      "edge_only": {
+        "n": 1797,
+        "edge": 1797,
+        "edge_errors": 227,
+        "total_errors": 227,
+        "edge_error_rate": 0.12632164718976072,
+        "accuracy": 0.8736783528102393,
+        "fallback_calls": 0
+      }
+    },
+    "dim_noise": {
+      "always_fallback": {
+        "n": 1797,
+        "edge": 0,
+        "edge_errors": 0,
+        "total_errors": 305,
+        "edge_error_rate": null,
+        "accuracy": 0.8302726766833611,
+        "fallback_calls": 1797
+      },
+      "fixed_90": {
+        "n": 1797,
+        "edge": 352,
+        "edge_errors": 45,
+        "total_errors": 323,
+        "edge_error_rate": 0.1278409090909091,
+        "accuracy": 0.8202559821925431,
+        "fallback_calls": 1445
+      },
+      "empirical": {
+        "n": 1797,
+        "edge": 898,
+        "edge_errors": 233,
+        "total_errors": 430,
+        "edge_error_rate": 0.2594654788418708,
+        "accuracy": 0.7607122982749026,
+        "fallback_calls": 899
+      },
+      "risk_gate": {
+        "n": 1797,
+        "edge": 898,
+        "edge_errors": 233,
+        "total_errors": 430,
+        "edge_error_rate": 0.2594654788418708,
+        "accuracy": 0.7607122982749026,
+        "fallback_calls": 899
+      },
+      "edge_only": {
+        "n": 1797,
+        "edge": 1797,
+        "edge_errors": 765,
+        "total_errors": 765,
+        "edge_error_rate": 0.4257095158597663,
+        "accuracy": 0.5742904841402338,
+        "fallback_calls": 0
+      }
+    },
+    "pixel_shift": {
+      "always_fallback": {
+        "n": 1797,
+        "edge": 0,
+        "edge_errors": 0,
+        "total_errors": 738,
+        "edge_error_rate": null,
+        "accuracy": 0.5893155258764607,
+        "fallback_calls": 1797
+      },
+      "fixed_90": {
+        "n": 1797,
+        "edge": 539,
+        "edge_errors": 54,
+        "total_errors": 626,
+        "edge_error_rate": 0.10018552875695733,
+        "accuracy": 0.6516416249304396,
+        "fallback_calls": 1258
+      },
+      "empirical": {
+        "n": 1797,
+        "edge": 1159,
+        "edge_errors": 283,
+        "total_errors": 599,
+        "edge_error_rate": 0.2441760138050043,
+        "accuracy": 0.6666666666666666,
+        "fallback_calls": 638
+      },
+      "risk_gate": {
+        "n": 1797,
+        "edge": 1159,
+        "edge_errors": 283,
+        "total_errors": 599,
+        "edge_error_rate": 0.2441760138050043,
+        "accuracy": 0.6666666666666666,
+        "fallback_calls": 638
+      },
+      "edge_only": {
+        "n": 1797,
+        "edge": 1797,
+        "edge_errors": 678,
+        "total_errors": 678,
+        "edge_error_rate": 0.3772954924874791,
+        "accuracy": 0.6227045075125208,
+        "fallback_calls": 0
+      }
+    }
+  }
+}

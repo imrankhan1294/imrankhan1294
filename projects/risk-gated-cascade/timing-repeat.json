@@ -1,0 +1,128 @@
+{
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.12.16",
+  "package_versions": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "sklearn": "1.8.0"
+  },
+  "threads": 1,
+  "threshold": 0.65,
+  "conditions": {
+    "clean": {
+      "single": {
+        "batch_size": 1,
+        "paired_trials": 1024,
+        "accepted": 818,
+        "total": 1024,
+        "direct": {
+          "mean": 0.130923828125,
+          "median": 0.0957195,
+          "p95": 0.2629435,
+          "images_per_second": 7638.029030477526
+        },
+        "cascade": {
+          "mean": 0.1260229833984375,
+          "median": 0.0822795,
+          "p95": 0.3176608499999999,
+          "images_per_second": 7935.060518591075
+        }
+      },
+      "batch64": {
+        "batch_size": 64,
+        "paired_trials": 128,
+        "accepted": 6368,
+        "total": 8192,
+        "direct": {
+          "mean": 3.473651703125,
+          "median": 3.1013895,
+          "p95": 4.131736449999999,
+          "images_per_second": 18424.414843440896
+        },
+        "cascade": {
+          "mean": 1.3139378125,
+          "median": 1.191394,
+          "p95": 2.283110799999999,
+          "images_per_second": 48708.545709806946
+        }
+      }
+    },
+    "dim_noise": {
+      "single": {
+        "batch_size": 1,
+        "paired_trials": 1024,
+        "accepted": 530,
+        "total": 1024,
+        "direct": {
+          "mean": 0.1254916181640625,
+          "median": 0.09636,
+          "p95": 0.2557001999999999,
+          "images_per_second": 7968.659697197
+        },
+        "cascade": {
+          "mean": 0.164463658203125,
+          "median": 0.157051,
+          "p95": 0.3745309499999996,
+          "images_per_second": 6080.3706479940065
+        }
+      },
+      "batch64": {
+        "batch_size": 64,
+        "paired_trials": 128,
+        "accepted": 4096,
+        "total": 8192,
+        "direct": {
+          "mean": 3.84259209375,
+          "median": 3.582489,
+          "p95": 5.668420449999998,
+          "images_per_second": 16655.42384894207
+        },
+        "cascade": {
+          "mean": 2.636458484375,
+          "median": 2.29498,
+          "p95": 4.473917649999999,
+          "images_per_second": 24274.988731776626
+        }
+      }
+    },
+    "pixel_shift": {
+      "single": {
+        "batch_size": 1,
+        "paired_trials": 1024,
+        "accepted": 661,
+        "total": 1024,
+        "direct": {
+          "mean": 0.1907520712890625,
+          "median": 0.103671,
+          "p95": 0.4577071999999999,
+          "images_per_second": 5242.407032553879
+        },
+        "cascade": {
+          "mean": 0.22971879003906248,
+          "median": 0.1468815,
+          "p95": 0.73424735,
+          "images_per_second": 4353.148472660661
+        }
+      },
+      "batch64": {
+        "batch_size": 64,
+        "paired_trials": 128,
+        "accepted": 5346,
+        "total": 8192,
+        "direct": {
+          "mean": 3.4054869375,
+          "median": 3.2242445,
+          "p95": 4.878709199999999,
+          "images_per_second": 18793.200847507287
+        },
+        "cascade": {
+          "mean": 1.858152390625,
+          "median": 1.693415,
+          "p95": 2.9238057499999996,
+          "images_per_second": 34442.81552089129
+        }
+      }
+    }
+  }
+}

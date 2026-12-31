@@ -11,6 +11,10 @@
                                └───── final label ─────┘
 ```
 
+## Follow-up audit (December 31, 2026)
+
+[Cross-writer cohort and measured CPU latency](COHORT.md): the original UCI distribution exposes a clean-test **5.62%** accepted edge error, above the intended 5% target. Clean batch throughput improved by 2.36–2.64× across two timed runs, yet quality failed; the gate is not cleared for deployment.
+
 ## Measured results
 
 Twenty deterministic random splits of the [scikit-learn digits dataset](https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_digits.html), seeds 1230–1249, each with 900 training, 450 calibration and 447 held-out images. These are **8,940 repeated test observations, not 8,940 distinct images**. Each split fits both classifiers on the same training set. The gate sees only calibration labels; the test set is never used to choose it. The fixed threshold and empirical threshold baselines use the same models and splits.
