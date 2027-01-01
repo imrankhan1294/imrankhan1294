@@ -16,9 +16,11 @@ Calibration selected threshold 0.65: 26 errors in 930 accepted rows, with a 4.37
 | --- | ---: | ---: | ---: | ---: |
 | Clean | **79 / 1,405 (5.62%)** | 94.49% | 97.77% | 78.19% |
 | Dim + noise | **233 / 898 (25.95%)** | 76.07% | 83.03% | 49.97% |
-| One-pixel translation | **283 / 1,159 (24.42%)** | 66.67% | 58.93% | 64.50% |
+| One-column feature-grid shift | **283 / 1,159 (24.42%)** | 66.67% | 58.93% | 64.50% |
 
-Even clean scans now exceed the 5% target, despite a passing calibration bound. This is a failure of transfer, not a refutation of the mathematical bound under its assumptions. The previous random-split result mixed writers; the new fit/calibration population is from a different set of writers than the test. We cannot attribute the entire difference to writer shift or claim a writer-level guarantee. The 0.90 fixed-confidence comparison on clean images gets 14 / 935 edge errors (1.50%) and 97.38% overall accuracy, but choosing it after examining this test would not establish a new valid guarantee. The perturbed tests also invalidate automatic acceptance; the fallback is itself poor under translation. A real deployment should block unvalidated auto-acceptance, collect labeled examples from the target setting and evaluate on a separately reserved set.
+Even clean scans now exceed the 5% target, despite a passing calibration bound. This is a failure of transfer, not a refutation of the mathematical bound under its assumptions. The previous random-split result mixed writers; the new fit/calibration population is from a different set of writers than the test. We cannot attribute the entire difference to writer shift or claim a writer-level guarantee. The 0.90 fixed-confidence comparison on clean images gets 14 / 935 edge errors (1.50%) and 97.38% overall accuracy, but choosing it after examining this test would not establish a new valid guarantee. The perturbed tests also invalidate automatic acceptance; the fallback is itself poor under the feature-grid shift. A real deployment should block unvalidated auto-acceptance, collect labeled examples from the target setting and evaluate on a separately reserved set.
+
+The shift moves one column of the 8×8 block-count feature grid, not one original bitmap pixel; it also clips border content. See the [paired shift diagnostic](SHIFT.md) for controlled comparisons.
 
 ## Measured CPU cost, not just avoided calls
 
@@ -30,7 +32,7 @@ Two full timing runs on the same shared AMD EPYC 9V74 cloud CPU, Python 3.12.16,
 | --- | ---: | ---: | ---: |
 | Clean | 0.116 / 0.107 | 0.096 / 0.082 | 2.36× / 2.64× |
 | Dim + noise | 0.090 / 0.124 | 0.096 / 0.157 | 1.44× / 1.46× |
-| Translation | 0.109 / 0.124 | 0.104 / 0.147 | 1.90× / 1.83× |
+| Feature-grid shift | 0.109 / 0.124 | 0.104 / 0.147 | 1.90× / 1.83× |
 
 On clean input, single-image p95 was 0.863 / 0.784 ms in run 1 and 0.263 / 0.318 ms in run 2 (direct / cascade). A median improvement is not a consistent tail latency win. Clean batch throughput improved, but the edge error target failed; speed is not permission to deploy. Batch throughput is computed from completed images divided by elapsed batch time, not an individual request latency. Shared host scheduling, cache and hardware differ across runs and environments. No claims about production throughput, real scanners, cloud bills, networks, GPU performance or superiority to the literature.
 

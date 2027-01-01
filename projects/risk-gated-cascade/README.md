@@ -15,6 +15,10 @@
 
 [Cross-writer cohort and measured CPU latency](COHORT.md): the original UCI distribution exposes a clean-test **5.62%** accepted edge error, above the intended 5% target. Clean batch throughput improved by 2.36–2.64× across two timed runs, yet quality failed; the gate is not cleared for deployment.
 
+## Follow-up audit (January 1, 2027)
+
+[Paired shift diagnosis](SHIFT.md): on the same frozen test cohort, clipping the rightmost column alone costs one net correct prediction. Shifting the remaining content costs 499. The effect persists on images with an empty right border. This is a diagnostic of the fixed synthetic stress, not a new validation or mitigation.
+
 ## Measured results
 
 Twenty deterministic random splits of the [scikit-learn digits dataset](https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_digits.html), seeds 1230–1249, each with 900 training, 450 calibration and 447 held-out images. These are **8,940 repeated test observations, not 8,940 distinct images**. Each split fits both classifiers on the same training set. The gate sees only calibration labels; the test set is never used to choose it. The fixed threshold and empirical threshold baselines use the same models and splits.
@@ -31,7 +35,7 @@ The risk gate avoids 53.56% of fallback invocations relative to always using the
 
 ## What changes when scans drift?
 
-The same held-out inputs are perturbed, with no retuning of the gate. A dim/noisy scan scales pixel intensity by 0.65 and adds Gaussian noise (standard deviation 3, clipped to 0–16); a translation shifts every image one pixel right with zero fill. These are deliberately synthetic stresses.
+The same held-out inputs are perturbed, with no retuning of the gate. A dim/noisy scan scales pixel intensity by 0.65 and adds Gaussian noise (standard deviation 3, clipped to 0–16); the shift moves the 8×8 feature grid one column right, fills the left column with zero, and discards the last column. Each grid cell summarizes a 4×4 block of the original normalized 32×32 bitmap ([UCI dataset](https://doi.org/10.24432/C50P49)); this is not a raw-pixel translation. These are deliberately synthetic stresses.
 
 | Input | Risk gate edge error | Splits above 5% | Risk gate accuracy | Always-fallback accuracy | Fallback invoked |
 | --- | ---: | ---: | ---: | ---: | ---: |
